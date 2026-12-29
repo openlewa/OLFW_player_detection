@@ -1,0 +1,23 @@
+{
+  "enabled": true,
+  "continuousPing": true,
+  "detectionDurationMs": 5000,
+  "startRadius": 5.0,
+  "maxRadius": 220.0,
+  "continuousPauseMs": 0,
+  "cooldownMs": 0,
+  "revealDurationMs": 10000,
+  "command": "detectplayers",
+  "keybind": "F6",
+  "keybindDescription": "Player Detection an/aus",
+  "minimapPulse": true,
+  "worldPulse": true,
+  "pulseColor": [40, 170, 255, 160],
+  "pulseColorRevealed": [255, 60, 60, 220],
+  "blipSprite": 1,
+  "blipColour": 3,
+  "blipScale": 0.85,
+  "notifyOnReveal": false,
+  "notifyOnEmpty": false,
+  "notifyOnToggle": true
+}
