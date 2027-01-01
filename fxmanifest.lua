@@ -2,6 +2,7 @@ fx_version 'cerulean'
 game 'gta5'
 
 name 'player_detection'
+author 'openlewa'
 description 'Time-based expanding minimap ping that reveals other players on contact'
 version '1.0.0'
 
